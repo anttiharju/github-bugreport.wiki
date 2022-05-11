@@ -1,4 +1,5 @@
 You should see only one GitHub logo below.
+
 ![GitHub Light](https://github.com/github.png#gh-dark-mode-only)
 ![GitHub Dark](https://github.com/github.png#gh-light-mode-only)
 
